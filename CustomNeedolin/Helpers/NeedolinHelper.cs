@@ -1,8 +1,5 @@
-﻿using BepInEx.Configuration;
-using CustomNeedolin.Settings;
-using DanielSteginkUtils.ExternalFiles;
+﻿using DanielSteginkUtils.ExternalFiles;
 using DanielSteginkUtils.Helpers;
-using HarmonyLib;
 using HutongGames.PlayMaker;
 using System.Collections.Generic;
 using System.IO;
@@ -88,7 +85,12 @@ namespace CustomNeedolin.Helpers
                     return null;
                 }
 
-                return GetAudioClip.GetAudioClipFromStream(stream, fileName);
+                AudioClip? clip = GetAudioClip.GetAudioClipFromStream(stream, fileName);
+                if (clip != null)
+                {
+                    loadedClips.Add(fileName, clip);
+                }
+                return clip;
             }
         }
     }

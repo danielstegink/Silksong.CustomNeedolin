@@ -11,13 +11,17 @@ alongside the existing files.
 Once your desired file is in the audio folder, open 
 the Bepinex menu (F1), go to CustomNeedolin, and type 
 the file's name into the Audio File field without the 
-file extension. For example, to play Sakura by 
-Zambolino, enter "Zambolino - Sakura" into the field.
+file extension. For example, to play the provided song 
+file "Zambolino - Sakura.wav", enter "Zambolino - Sakura" 
+into the field.
+
+From the Bepinex menu, you can also tell the game to pick
+songs at random from those found in the audio folder.
 
 ## Warnings
-This mod does not currently mute or overwrite the audio played by
-the Spider Strings tool.
+This mod does not currently mute or overwrite the audio 
+played by the Spider Strings tool.
 
 ## Music Credit
-The provided music clip is Sakura by Zambolino, 
-found on freetouse.com
+The provided music file is Sakura by Zambolino, found on 
+freetouse.com

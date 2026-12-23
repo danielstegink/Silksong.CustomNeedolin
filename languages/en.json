@@ -1,4 +1,7 @@
 {
 	"NAME": "Audio File",
-	"DESC": "Name of the audio file to play with the Needolin"
+	"DESC": "Name of the audio file to play with the Needolin",
+
+	"RAND_NAME": "Randomize",
+	"RAND_DESC": "Pick a song at random from the audio folder"
 }

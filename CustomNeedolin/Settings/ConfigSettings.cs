@@ -7,9 +7,14 @@ namespace CustomNeedolin.Settings
     public static class ConfigSettings
     {
         /// <summary>
-        /// Integrates with UI to set audio clip file name
+        /// Name of the file to use
         /// </summary>
         public static ConfigEntry<string> fileName;
+
+        /// <summary>
+        /// Pick a song at random
+        /// </summary>
+        public static ConfigEntry<bool> getRandomSong;
 
         /// <summary>
         /// Initializes the settings
@@ -27,7 +32,19 @@ namespace CustomNeedolin.Settings
             }
             else
             {
-                fileName = config.Bind("Modifier", "Audio File", "", "Name of the audio file to play with the Needolin");
+                fileName = config.Bind("Modifier", "NAME", "", "DESC");
+            }
+
+            name = new LocalisedString($"Mods.{CustomNeedolin.Id}", "RAND_NAME");
+            description = new LocalisedString($"Mods.{CustomNeedolin.Id}", "RAND_DESC");
+            if (name.Exists &&
+                description.Exists)
+            {
+                getRandomSong = config.Bind("Modifier", name, false, description);
+            }
+            else
+            {
+                getRandomSong = config.Bind("Modifier", "RAND_NAME", false, "RAND_DESC");
             }
 
             fileName.SettingChanged += OnSettingChanged;
